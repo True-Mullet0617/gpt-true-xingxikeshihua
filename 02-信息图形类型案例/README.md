@@ -14,7 +14,7 @@
 | 图片式信息图形 | [概述](./08-%E5%9B%BE%E7%89%87%E5%BC%8F%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2/README.md) | [五维分析](./08-%E5%9B%BE%E7%89%87%E5%BC%8F%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2/00-%E6%A0%87%E7%AD%BE%E8%AF%B4%E6%98%8E.md) | 0 |
 | 层级型信息图形 | [概述](./09-%E5%B1%82%E7%BA%A7%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2/README.md) | [五维分析](./09-%E5%B1%82%E7%BA%A7%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2/00-%E6%A0%87%E7%AD%BE%E8%AF%B4%E6%98%8E.md) | 0 |
 | 单一图表型信息图形 | [概述](./10-%E5%8D%95%E4%B8%80%E5%9B%BE%E8%A1%A8%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2/README.md) | [五维分析](./10-%E5%8D%95%E4%B8%80%E5%9B%BE%E8%A1%A8%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2/00-%E6%A0%87%E7%AD%BE%E8%AF%B4%E6%98%8E.md) | 0 |
-| 文字可视化 | [概述](./11-%E6%96%87%E5%AD%97%E5%8F%AF%E8%A7%86%E5%8C%96/README.md) | [五维分析](./11-%E6%96%87%E5%AD%97%E5%8F%AF%E8%A7%86%E5%8C%96/00-%E6%A0%87%E7%AD%BE%E8%AF%B4%E6%98%8E.md) | 0 |
+| 文字可视化 | [概述](./11-%E6%96%87%E5%AD%97%E5%8F%AF%E8%A7%86%E5%8C%96/README.md) | [五维分析](./11-%E6%96%87%E5%AD%97%E5%8F%AF%E8%A7%86%E5%8C%96/00-%E6%A0%87%E7%AD%BE%E8%AF%B4%E6%98%8E.md) | 0（分析1，图片待补） |
 | Anatomical | [概述](./12-Anatomical/README.md) | [五维分析](./12-Anatomical/00-%E6%A0%87%E7%AD%BE%E8%AF%B4%E6%98%8E.md) | 0 |
 | Visual Resume | [概述](./13-Visual%20Resume/README.md) | [五维分析](./13-Visual%20Resume/00-%E6%A0%87%E7%AD%BE%E8%AF%B4%E6%98%8E.md) | 0 |
 | 手稿型 | [概述](./14-%E6%89%8B%E7%A8%BF%E5%9E%8B/README.md) | [五维分析](./14-%E6%89%8B%E7%A8%BF%E5%9E%8B/00-%E6%A0%87%E7%AD%BE%E8%AF%B4%E6%98%8E.md) | 0 |
