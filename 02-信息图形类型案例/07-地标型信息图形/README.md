@@ -6,7 +6,7 @@ Location Infographics。地名、站点与路线共同支持定位和路线追�
 
 ## 案例
 
-已补充 Fortune 500 都市圈营收案例，见[案例材料目录](./%E6%A1%88%E4%BE%8B/README.md)。
+已补充 Fortune 500 都市圈营收案例与 AFRICA 非洲地理漫游案例分析，见[案例材料目录](./%E6%A1%88%E4%BE%8B/README.md)。
 
 ## 相关数据逻辑
 
