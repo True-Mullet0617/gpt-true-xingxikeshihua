@@ -6,7 +6,7 @@ How-to Infographics。通过部件分解或操作演示说明如何组成、制�
 
 ## 案例
 
-当前暂无案例。
+- [CASE-0001｜EGG IN HONGDAE AREA（弘大地区蛋包饭信息图）](./案例/CASE-0001-EGG-IN-HONGDAE-AREA/案例1分析.md)｜编年型数据逻辑 × 示意图型表现。
 
 ## 相关数据逻辑
 
