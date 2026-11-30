@@ -24,4 +24,4 @@
 - [知识回写规范](../../%E6%A1%88%E4%BE%8B%E5%BD%95%E5%85%A5%E4%B8%8E%E7%9F%A5%E8%AF%86%E5%9B%9E%E5%86%99%E8%A7%84%E8%8C%83.md)
 - PDF 标签来源：第 75 页
 - 当前实际入仓的图像案例：**1**
-- [CASE-0005｜London City Facts（伦敦城市事实）](./CASE-0005-London-City-Facts/案例1分析.md)｜[案例1图片](./CASE-0005-London-City-Facts/案例1图片.webp)
+- [CASE-0005｜London City Facts（伦敦城市事实）](./CASE-0005-London-City-Facts/案例1分析.md)｜[案例1图片](./CASE-0005-London-City-Facts/案例1图片.jpg)
