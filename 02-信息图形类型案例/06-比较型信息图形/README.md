@@ -6,7 +6,7 @@ Comparison Infographics。用对照布局、共用指标和可比编码表达异
 
 ## 案例
 
-当前暂无案例。
+已录入 [案例1分析｜Home Economics（1978 vs 2018）](./案例/CASE-0003-Home-Economics/案例1分析.md)。
 
 ## 相关数据逻辑
 
