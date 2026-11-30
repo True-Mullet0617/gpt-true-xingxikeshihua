@@ -6,7 +6,7 @@ Photo-graphic Infographics。照片承载现实对象或情境，图表与标签
 
 ## 案例
 
-当前暂无案例。
+- [CASE-0005｜London City Facts（伦敦城市事实）](./案例/CASE-0005-London-City-Facts/案例1分析.md)（五大基础逻辑：层级型；表现标签：图片式）
 
 ## 补充研究与材料
 
