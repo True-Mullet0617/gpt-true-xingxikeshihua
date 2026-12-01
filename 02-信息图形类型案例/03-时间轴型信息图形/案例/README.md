@@ -1,8 +1,6 @@
-# 时间轴型案例材料
+# 时间轴型信息图形｜案例
 
-- [Royal Station Hotel 历史时间轴](../%E6%A1%88%E4%BE%8B1%E5%88%86%E6%9E%90.md) · [本地案例图](../%E6%A1%88%E4%BE%8B1%E5%88%86%E6%9E%90.jpg)
-- [Disney’s folio 角色年表](../%E6%A1%88%E4%BE%8B2%E5%88%86%E6%9E%90.md) · [本地案例图](../%E6%A1%88%E4%BE%8B2%E5%88%86%E6%9E%90.jpg)
+- [03-CASE-0001｜Royal Station Hotel 历史时间轴](CASE-0001-Royal-Station-Hotel/00-%E6%A1%88%E4%BE%8B%E6%A6%82%E8%A7%88%E4%B8%8E%E5%8E%9F%E5%9B%BE%E6%9D%A5%E6%BA%90.md) · 本地图像
+- [03-CASE-0002｜Disney’s folio 角色年表](CASE-0002-Disneys-Folio/00-%E6%A1%88%E4%BE%8B%E6%A6%82%E8%A7%88%E4%B8%8E%E5%8E%9F%E5%9B%BE%E6%9D%A5%E6%BA%90.md) · 本地预览图
 
-以上为本库已有的两份图文案例，基础数据集与数据字典待补充。
-
-[返回标签说明](../00-%E6%A0%87%E7%AD%BE%E8%AF%B4%E6%98%8E.md) · [返回标签目录](../README.md)
+[标签说明](../00-%E6%A0%87%E7%AD%BE%E8%AF%B4%E6%98%8E.md) · [全库案例索引](../../%E6%A1%88%E4%BE%8B%E7%B4%A2%E5%BC%95.md)
