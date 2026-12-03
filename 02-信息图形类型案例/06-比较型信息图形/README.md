@@ -6,7 +6,7 @@ Comparison Infographics。用对照布局、共用指标和可比编码表达异
 
 ## 案例
 
-- [06-CASE-0001｜Home Economics（1978 vs 2018）](%E6%A1%88%E4%BE%8B/CASE-0001-Home-Economics/00-%E6%A1%88%E4%BE%8B%E6%A6%82%E8%A7%88%E4%B8%8E%E5%8E%9F%E5%9B%BE%E6%9D%A5%E6%BA%90.md) · 原图待补
+- [06-CASE-0001｜Home Economics（1978 vs 2018）](%E6%A1%88%E4%BE%8B/CASE-0001-Home-Economics/00-%E6%A1%88%E4%BE%8B%E6%A6%82%E8%A7%88%E4%B8%8E%E5%8E%9F%E5%9B%BE%E6%9D%A5%E6%BA%90.md) · 图像已收录
 - [06-CASE-0002｜第六次生物大灭绝](%E6%A1%88%E4%BE%8B/CASE-0002-%E7%AC%AC%E5%85%AD%E6%AC%A1%E7%94%9F%E7%89%A9%E5%A4%A7%E7%81%AD%E7%BB%9D/00-%E6%A1%88%E4%BE%8B%E6%A6%82%E8%A7%88%E4%B8%8E%E5%8E%9F%E5%9B%BE%E6%9D%A5%E6%BA%90.md) · 原图外链
 
 ## 相关数据逻辑
