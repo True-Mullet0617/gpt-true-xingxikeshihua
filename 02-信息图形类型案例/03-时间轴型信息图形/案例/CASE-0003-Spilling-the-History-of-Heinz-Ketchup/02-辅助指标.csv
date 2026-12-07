@@ -1,0 +1,4 @@
+﻿"metric_id","source_label","value","qualifier","unit","period_or_denominator"
+"M01","1905","5000000","超过","瓶","图示1905生产量"
+"M02","TODAY","650000000","图示值","瓶","每年"
+"M03","TODAY","2","约","独立小袋","每人"
