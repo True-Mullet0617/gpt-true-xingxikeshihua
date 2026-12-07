@@ -1,0 +1,4 @@
+y_start_px,y_end_px_inclusive,pixel_count,dark_count,dark_pct
+0,299,180000,1053,0.59
+300,599,180000,7714,4.29
+600,899,180000,23996,13.33
