@@ -1,0 +1,9 @@
+object_id,metric_id,display_group_count,displayed_total_estimate,unit,evidence_status
+GB,population,1,45000000,person,pictogram_estimate
+GB,cattle,1,7500000,head,pictogram_estimate
+GB,pigs,1,5000000,head,pictogram_estimate
+GB,sheep,1,25000000,head,pictogram_estimate
+US,population,3,135000000,person,pictogram_estimate
+US,cattle,3,67500000,head,pictogram_estimate
+US,pigs,3,45000000,head,pictogram_estimate
+US,sheep,3,52500000,head,pictogram_estimate
