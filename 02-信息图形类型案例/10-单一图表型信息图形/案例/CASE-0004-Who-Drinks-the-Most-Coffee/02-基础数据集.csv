@@ -1,0 +1,65 @@
+record_id,display_order,display_object,display_region,cups_per_person_day,unit,reference_as_of
+V01,1,Luxembourg,Europe,5.3,cups/person/day,2025
+V02,2,Finland,Europe,3.8,cups/person/day,2025
+V03,3,Sweden,Europe,2.6,cups/person/day,2025
+V04,4,Norway,Europe,2.6,cups/person/day,2025
+V05,5,Denmark,Europe,2.0,cups/person/day,2025
+V06,6,Austria,Europe,2.0,cups/person/day,2025
+V07,7,Switzerland,Europe,1.9,cups/person/day,2025
+V08,8,Netherlands,Europe,1.8,cups/person/day,2025
+V09,9,Greece,Europe,1.7,cups/person/day,2025
+V10,10,Germany,Europe,1.6,cups/person/day,2025
+V11,11,Lebanon,Asia & Middle East,1.6,cups/person/day,2025
+V12,12,Brazil,Americas,1.6,cups/person/day,2025
+V13,13,Canada,Americas,1.6,cups/person/day,2025
+V14,14,Belgium,Europe,1.6,cups/person/day,2025
+V15,15,Slovenia,Europe,1.5,cups/person/day,2025
+V16,16,France,Europe,1.5,cups/person/day,2025
+V17,17,Croatia,Europe,1.5,cups/person/day,2025
+V18,18,Italy,Europe,1.4,cups/person/day,2025
+V19,19,Estonia,Europe,1.4,cups/person/day,2025
+V20,20,Lithuania,Europe,1.4,cups/person/day,2025
+V21,21,Cyprus,Europe,1.4,cups/person/day,2025
+V22,22,Portugal,Europe,1.4,cups/person/day,2025
+V23,23,Czechia,Europe,1.3,cups/person/day,2025
+V24,24,U.S.,Americas,1.2,cups/person/day,2025
+V25,25,Australia,Oceania,1.1,cups/person/day,2025
+V26,26,Ireland,Europe,1.1,cups/person/day,2025
+V27,27,Spain,Europe,1.1,cups/person/day,2025
+V28,28,Costa Rica,Americas,1.1,cups/person/day,2025
+V29,29,Bulgaria,Europe,1.0,cups/person/day,2025
+V30,30,Latvia,Europe,1.0,cups/person/day,2025
+V31,31,Poland,Europe,1.0,cups/person/day,2025
+V32,32,Japan,Asia & Middle East,0.9,cups/person/day,2025
+V33,33,Romania,Europe,0.9,cups/person/day,2025
+V34,34,South Korea,Asia & Middle East,0.7,cups/person/day,2025
+V35,35,Algeria,Africa,0.7,cups/person/day,2025
+V36,36,El Salvador,Americas,0.7,cups/person/day,2025
+V37,37,Venezuela,Americas,0.7,cups/person/day,2025
+V38,38,Malta,Europe,0.7,cups/person/day,2025
+V39,39,Hungary,Europe,0.6,cups/person/day,2025
+V40,40,Slovakia,Europe,0.6,cups/person/day,2025
+V41,41,Colombia,Americas,0.6,cups/person/day,2025
+V42,42,Ukraine,Europe,0.6,cups/person/day,2025
+V43,43,Saudi Arabia,Asia & Middle East,0.5,cups/person/day,2025
+V44,44,Dom. Republic,Americas,0.5,cups/person/day,2025
+V45,45,Honduras,Americas,0.5,cups/person/day,2025
+V46,46,Russia,Europe,0.5,cups/person/day,2025
+V47,47,Taiwan,Asia & Middle East,0.5,cups/person/day,2025
+V48,48,Ethiopia,Africa,0.5,cups/person/day,2025
+V49,49,Haiti,Americas,0.5,cups/person/day,2025
+V50,50,Philippines,Asia & Middle East,0.4,cups/person/day,2025
+V51,51,Vietnam,Asia & Middle East,0.4,cups/person/day,2025
+V52,52,Guatemala,Americas,0.3,cups/person/day,2025
+V53,53,Turkey,Asia & Middle East,0.3,cups/person/day,2025
+V54,54,Morocco,Africa,0.3,cups/person/day,2025
+V55,55,Thailand,Asia & Middle East,0.3,cups/person/day,2025
+V56,56,Mexico,Americas,0.3,cups/person/day,2025
+V57,57,Indonesia,Asia & Middle East,0.3,cups/person/day,2025
+V58,58,Sudan,Africa,0.2,cups/person/day,2025
+V59,59,Argentina,Americas,0.2,cups/person/day,2025
+V60,60,Madagascar,Africa,0.2,cups/person/day,2025
+V61,61,Egypt,Africa,0.2,cups/person/day,2025
+V62,62,South Africa,Africa,0.2,cups/person/day,2025
+V63,63,Peru,Americas,0.1,cups/person/day,2025
+V64,64,Uganda,Africa,0.1,cups/person/day,2025
