@@ -1,0 +1,5 @@
+record_id,panel_id,subject_label,x_start_px,x_end_px,bar_top_y_px,axis_zero_y_px,axis_twelve_y_px,implied_kg_per_person_year
+"37","consumption_lower","Nouvelle-Zélande","904","928","1430","1564","1347","7.41"
+"38","consumption_lower","Russie","940","968","1477","1564","1347","4.81"
+"39","consumption_lower","USA","978","1006","1484","1564","1347","4.42"
+"40","consumption_lower","Japon","1015","1043","1542","1564","1347","1.22"
