@@ -1,0 +1,13 @@
+item_id,display_category,item_name,gloss_as_printed,shape,feature,use_example,origin_claim,period_claim,group_evidence
+P01,Short Pastas,Penne,quill,斜切管状,粗管与纵纹留住酱汁,焗烤,,,图面归组
+P02,Short Pastas,Rotini,twists,短螺旋状,凹槽挂酱,番茄酱,意大利南部,,图面归组
+P03,Short Pastas,Farfalle,butterflies,蝴蝶结状,中部收紧,奶油酱,意大利北部,16世纪,图面归组
+P04,Short Pastas,Rotelle,small wheel,车轮状,辐条间留住食材,汤,,,图面归组
+P05,Short Pastas,Gemelli,twins,双绞状,单股形成双股外观,海鲜,,,图面归组
+P06,Short Pastas,Radiatori,radiator,短而有褶的块状,褶边似散热器,沙拉,,,图面归组
+P07,Stuffed Pastas,Ravioli,little turnips,方枕状,填馅,浓酱,托斯卡纳,14世纪,图面归组
+P08,Stuffed Pastas,Gnocchi,knuckle,椭圆团状,小面团,番茄酱,中东,,按邻近推定
+P09,Long Pastas,Pappardelle,to gobble up,宽带状,比 Tagliatelle 宽,肉酱,,,图面归组
+P10,Long Pastas,Tagliatelle,to cut,长带状,带形扁平,带块状食材的酱汁,,,图面归组
+P11,Long Pastas,Spaghetti,length of cord,细长线状,多根平行细线,番茄酱,,,图面归组
+P12,Pastina,Orzo,barley,米粒状,细小且紧实,汤,,,按邻近推定
