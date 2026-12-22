@@ -84,4 +84,4 @@ ISOTYPE 的关键不只是“画风相同的扁平图标”，而是**借助标�
 3. Stanford Encyclopedia of Philosophy，*Otto Neurath: Visual Education*：https://plato.stanford.edu/entries/neurath/visual-education.html
 4. Christopher Burke，*Talking pictures (Isotype)*，Eye Magazine（2008）：https://www.eyemagazine.com/feature/article/talking-pictures1
 
-**本项目当前状态：** 已建立独立研究目录、专项案例库 `03-案例库/` 与拆解模板，等待通过多轮对话推敲后逐步收入经核实的原作与图符案例。
+[专项案例索引](./03-案例库/00-案例研究索引.md)提供图符选编、历史原作及跨库案例的图像与分析入口。
