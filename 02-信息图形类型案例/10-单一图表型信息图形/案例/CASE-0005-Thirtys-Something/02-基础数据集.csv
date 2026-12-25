@@ -1,0 +1,26 @@
+record_id,year,metric,value,unit,player_name,photo_id
+C2000,2000,qualified_count,9,人,,
+L2000-1,2000,leader_hr,47,支,Troy Glaus,P2000
+C2001,2001,qualified_count,8,人,,
+L2001-1,2001,leader_hr,52,支,Alex Rodriguez,P2001
+C2002,2002,qualified_count,5,人,,
+L2002-1,2002,leader_hr,37,支,Pat Burrell,P2002
+C2003,2003,qualified_count,2,人,,
+L2003-1,2003,leader_hr,43,支,Albert Pujols,P2003
+C2004,2004,qualified_count,6,人,,
+L2004-1,2004,leader_hr,48,支,Adrian Beltre,P2004
+C2005,2005,qualified_count,4,人,,
+L2005-1,2005,leader_hr,43,支,Mark Teixeira,P2005
+C2006,2006,qualified_count,2,人,,
+L2006-1,2006,leader_hr,35,支,Nick Swisher,P2006
+C2007,2007,qualified_count,6,人,,
+L2007-1,2007,leader_hr,50,支,Prince Fielder,P2007
+C2008,2008,qualified_count,7,人,,
+L2008-1,2008,leader_hr,37,支,Ryan Braun,
+L2008-2,2008,leader_hr,37,支,Miguel Cabrera,P2008
+C2009,2009,qualified_count,7,人,,
+L2009-1,2009,leader_hr,46,支,Prince Fielder,P2009
+C2010,2010,qualified_count,1,人,,
+L2010-1,2010,leader_hr,34,支,Carlos Gonzalez,P2010
+C2011,2011,qualified_count,4,人,,
+L2011-1,2011,leader_hr,34,支,Giancarlo Stanton,P2011
