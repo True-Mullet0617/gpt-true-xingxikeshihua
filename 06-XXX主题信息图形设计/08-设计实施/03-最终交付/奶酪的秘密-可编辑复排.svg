@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="3400" height="5440" viewBox="0 0 3400 5440" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>奶酪的秘密 · 可编辑复排稿</title>
+<desc>八种奶酪的风味、口感和熟成条件，左下按每公斤估计用奶量升序比较。</desc>
+<defs>
+<pattern id="paper" width="880" height="720" patternUnits="userSpaceOnUse"><rect width="880" height="720" fill="#ffcf60"/>
+<g fill="#efaa31" stroke="#ffe5a5" stroke-width="6"><circle cx="64" cy="60" r="116"/><circle cx="375" cy="4" r="154"/><circle cx="739" cy="123" r="60"/><circle cx="68" cy="425" r="46"/><circle cx="670" cy="579" r="152"/><circle cx="327" cy="485" r="95"/><circle cx="844" cy="355" r="79"/></g></pattern>
+<image id="board" xlink:href="../../06-视觉编码/02-图形符号与统计图形/奶酪插画原板.png" width="1024" height="1536"/>
+<path id="bottle" d="M11 0H35V7H32V19Q46 27 46 36V68Q46 72 42 72H4Q0 72 0 68V36Q0 27 14 19V7H11Z"/>
+<clipPath id="bottleClip"><use xlink:href="#bottle"/></clipPath>
+<clipPath id="sheet"><rect x="140" y="140" width="3120" height="5160"/></clipPath>
+
+</defs>
+<rect width="3400" height="5440" fill="url(#paper)"/>
+<rect x="140" y="140" width="3120" height="5160" fill="#fffefa"/>
+<circle cx="1700" cy="2490" r="746" fill="#faefd7"/>
+<image x="620" y="93" width="2160" height="720" xlink:href="../../06-视觉编码/02-图形符号与统计图形/标题A.png"/>
+<g clip-path="url(#sheet)"><image x="1060" y="2306" width="1280" height="3201" xlink:href="../../06-视觉编码/02-图形符号与统计图形/曼彻格与竖刀.png"/></g>
+<g id="cheese-CHE">
+<g transform="translate(681 1094) rotate(-2.0053522829578814)">
+<svg x="-256" y="-185.73617021276596" width="512" height="371.4723404255319" viewBox="15 40 470 341" overflow="hidden"><use xlink:href="#board"/></svg></g>
+<text x="681" y="1378" font-size="86" font-weight="700" fill="#ae431d" text-anchor="middle" font-family="Georgia,serif">Cheddar</text>
+<text x="681" y="1454" font-size="41" font-weight="700" fill="#4b3023" text-anchor="middle">农场切达 · 英国西南部 / 牛乳</text>
+<text x="262" y="1536" font-size="44" font-weight="700" fill="#ae431d" text-anchor="start">• 风味</text>
+<text x="394" y="1536" font-size="44" font-weight="400" fill="#4b3023" text-anchor="start">坚果香越嚼越浓，收尾有一丝清酸。</text>
+<text x="262" y="1604" font-size="44" font-weight="700" fill="#4d6c57" text-anchor="start">• 口感</text>
+<text x="394" y="1604" font-size="42" font-weight="400" fill="#4b3023" text-anchor="start">质地紧实，咬下去有阻力，很有嚼劲。</text>
+<path d="M 281 1644 v13 l9 4" fill="none" stroke="#df870e" stroke-width="4"/><circle cx="281" cy="1657" r="16" fill="none" stroke="#df870e" stroke-width="4"/>
+<text x="313" y="1672" font-size="35" font-weight="500" fill="#76523b" text-anchor="start">熟成至少 9 个月</text>
+</g>
+<g id="cheese-COM">
+<g transform="translate(1700 934) rotate(-5.443099053742821)">
+<svg x="-260.5" y="-168.8834745762712" width="521" height="337.7669491525424" viewBox="526 55 472 306" overflow="hidden"><use xlink:href="#board"/></svg></g>
+<text x="1700" y="1203" font-size="86" font-weight="700" fill="#ae431d" text-anchor="middle" font-family="Georgia,serif">Comté</text>
+<text x="1700" y="1279" font-size="41" font-weight="700" fill="#4b3023" text-anchor="middle">孔泰 · 法国 / 生牛乳</text>
+<text x="1281.5" y="1361" font-size="44" font-weight="700" fill="#ae431d" text-anchor="start">• 风味</text>
+<text x="1413.5" y="1361" font-size="44" font-weight="400" fill="#4b3023" text-anchor="start">烤榛子和奶油香中透出果干的甜。</text>
+<text x="1281.5" y="1429" font-size="44" font-weight="700" fill="#4d6c57" text-anchor="start">• 口感</text>
+<text x="1413.5" y="1429" font-size="44" font-weight="400" fill="#4b3023" text-anchor="start">紧密细腻，在舌面化开后滑如奶油。</text>
+<path d="M 1300.5 1469 v13 l9 4" fill="none" stroke="#df870e" stroke-width="4"/><circle cx="1300.5" cy="1482" r="16" fill="none" stroke="#df870e" stroke-width="4"/>
+<text x="1332.5" y="1497" font-size="35" font-weight="500" fill="#76523b" text-anchor="start">熟成至少 120 天，风味以 12 个月为例</text>
+</g>
+<g id="cheese-FET">
+<g transform="translate(2719 1233) rotate(3.151267873219528)">
+<svg x="-265.5" y="-173.52941176470588" width="531" height="347.05882352941177" viewBox="22 432 459 300" overflow="hidden"><use xlink:href="#board"/></svg></g>
+<text x="2719" y="1508" font-size="86" font-weight="700" fill="#ae431d" text-anchor="middle" font-family="Georgia,serif">Feta</text>
+<text x="2719" y="1584" font-size="41" font-weight="700" fill="#4b3023" text-anchor="middle">菲达 · 希腊 / 绵羊乳，可加山羊乳</text>
+<text x="2303" y="1666" font-size="44" font-weight="700" fill="#ae431d" text-anchor="start">• 风味</text>
+<text x="2435" y="1666" font-size="44" font-weight="400" fill="#4b3023" text-anchor="start">咸中透着乳酸，偶尔带点胡椒味。</text>
+<text x="2303" y="1734" font-size="44" font-weight="700" fill="#4d6c57" text-anchor="start">• 口感</text>
+<text x="2435" y="1734" font-size="44" font-weight="400" fill="#4b3023" text-anchor="start">切片能成形，轻压就散成湿润小块。</text>
+<path d="M 2322 1774 v13 l9 4" fill="none" stroke="#df870e" stroke-width="4"/><circle cx="2322" cy="1787" r="16" fill="none" stroke="#df870e" stroke-width="4"/>
+<text x="2354" y="1802" font-size="35" font-weight="500" fill="#76523b" text-anchor="start">熟成至少 2 个月</text>
+</g>
+<g id="cheese-GRU">
+<g transform="translate(571 2360) rotate(-3.151267873219528)">
+<svg x="-260" y="-159.83157894736843" width="520" height="319.66315789473686" viewBox="522 442 475 292" overflow="hidden"><use xlink:href="#board"/></svg></g>
+<text x="571" y="2646" font-size="85" font-weight="700" fill="#ae431d" text-anchor="middle" font-family="Georgia,serif">Gruyère</text>
+<text x="571" y="2722" font-size="41" font-weight="700" fill="#4b3023" text-anchor="middle">格吕耶尔 · 瑞士 / 生牛乳</text>
+<text x="262" y="2804" font-size="43" font-weight="700" fill="#ae431d" text-anchor="start">• 风味</text>
+<text x="394" y="2804" font-size="43" font-weight="400" fill="#4b3023" text-anchor="start">淡淡果香从乳香中透出，</text>
+<text x="394" y="2862" font-size="43" font-weight="400" fill="#4b3023" text-anchor="start">回味有坚果的甜。</text>
+<text x="262" y="2929" font-size="43" font-weight="700" fill="#4d6c57" text-anchor="start">• 口感</text>
+<text x="394" y="2929" font-size="43" font-weight="400" fill="#4b3023" text-anchor="start">入口紧实柔韧，</text>
+<text x="394" y="2987" font-size="42" font-weight="400" fill="#4b3023" text-anchor="start">嚼几下便在舌面慢慢融开。</text>
+<path d="M 281 3026 v13 l9 4" fill="none" stroke="#df870e" stroke-width="4"/><circle cx="281" cy="3039" r="16" fill="none" stroke="#df870e" stroke-width="4"/>
+<text x="313" y="3054" font-size="35" font-weight="500" fill="#76523b" text-anchor="start">熟成至少 5 个月，经典款 6–9 个月</text>
+</g>
+<g id="cheese-MAN">
+<g transform="translate(1428.5 1968.4146739130435) rotate(-21.47855914950381)">
+<text x="0" y="0" font-size="129" font-weight="700" fill="#ae431d" text-anchor="middle" font-family="Georgia,serif">M</text>
+</g>
+<g transform="translate(1530.5 1935.8190217391304) rotate(-13.801546247018877)">
+<text x="0" y="0" font-size="129" font-weight="700" fill="#ae431d" text-anchor="middle" font-family="Georgia,serif">a</text>
+</g>
+<g transform="translate(1611 1920.7398550724638) rotate(-7.3497445866249675)">
+<text x="0" y="0" font-size="129" font-weight="700" fill="#ae431d" text-anchor="middle" font-family="Georgia,serif">n</text>
+</g>
+<g transform="translate(1688 1915.104347826087) rotate(-0.9963478965049255)">
+<text x="0" y="0" font-size="129" font-weight="700" fill="#ae431d" text-anchor="middle" font-family="Georgia,serif">c</text>
+</g>
+<g transform="translate(1764 1917.968115942029) rotate(5.299229014688923)">
+<text x="0" y="0" font-size="129" font-weight="700" fill="#ae431d" text-anchor="middle" font-family="Georgia,serif">h</text>
+</g>
+<g transform="translate(1843 1929.818115942029) rotate(11.708588575551738)">
+<text x="0" y="0" font-size="129" font-weight="700" fill="#ae431d" text-anchor="middle" font-family="Georgia,serif">e</text>
+</g>
+<g transform="translate(1919.5 1949.9132246376812) rotate(17.646696721384092)">
+<text x="0" y="0" font-size="129" font-weight="700" fill="#ae431d" text-anchor="middle" font-family="Georgia,serif">g</text>
+</g>
+<g transform="translate(1998 1979.3507246376812) rotate(23.35874601410551)">
+<text x="0" y="0" font-size="129" font-weight="700" fill="#ae431d" text-anchor="middle" font-family="Georgia,serif">o</text>
+</g>
+<text x="1700" y="2060" font-size="41" font-weight="700" fill="#4b3023" text-anchor="middle">曼彻格 · 西班牙 / 曼彻格绵羊乳</text>
+<text x="1164" y="2136" font-size="41" font-weight="700" fill="#ae431d" text-anchor="start">• 风味</text>
+<text x="1296" y="2136" font-size="41" font-weight="400" fill="#4b3023" text-anchor="start">羊乳香浓，入口微酸，熟成越久辛辣感越明显。</text>
+<text x="1164" y="2201" font-size="41" font-weight="700" fill="#4d6c57" text-anchor="start">• 口感</text>
+<text x="1296" y="2201" font-size="41" font-weight="400" fill="#4b3023" text-anchor="start">咬下去很少回弹，入口油润，久熟后颗粒感更明显。</text>
+<path d="M 1183 2238 v13 l9 4" fill="none" stroke="#df870e" stroke-width="4"/><circle cx="1183" cy="2251" r="16" fill="none" stroke="#df870e" stroke-width="4"/>
+<text x="1215" y="2266" font-size="35" font-weight="500" fill="#76523b" text-anchor="start">整轮 ≤ 1.5 kg 熟成至少 30 天，较大轮至少 60 天</text>
+</g>
+<g id="cheese-MOZ">
+<g transform="translate(2829 2530) rotate(2.0053522829578814)">
+<svg x="-260" y="-169" width="520" height="338" viewBox="518 785 480 312" overflow="hidden"><use xlink:href="#board"/></svg></g>
+<text x="2829" y="2828" font-size="83" font-weight="700" fill="#ae431d" text-anchor="middle" font-family="Georgia,serif">Mozzarella</text>
+<text x="2829" y="2904" font-size="41" font-weight="700" fill="#4b3023" text-anchor="middle">莫扎里拉 · 意大利坎帕尼亚 / 水牛乳</text>
+<text x="2520" y="2986" font-size="43" font-weight="700" fill="#ae431d" text-anchor="start">• 风味</text>
+<text x="2652" y="2986" font-size="43" font-weight="400" fill="#4b3023" text-anchor="start">水牛乳带着黄油的浓香，</text>
+<text x="2652" y="3044" font-size="43" font-weight="400" fill="#4b3023" text-anchor="start">又有酸奶般的微酸。</text>
+<text x="2520" y="3111" font-size="43" font-weight="700" fill="#4d6c57" text-anchor="start">• 口感</text>
+<text x="2652" y="3111" font-size="43" font-weight="400" fill="#4b3023" text-anchor="start">薄薄的外层富有弹性，</text>
+<text x="2652" y="3169" font-size="43" font-weight="400" fill="#4b3023" text-anchor="start">咬开便渗出乳清。</text>
+<path d="M 2539 3208 v13 l9 4" fill="none" stroke="#df870e" stroke-width="4"/><circle cx="2539" cy="3221" r="16" fill="none" stroke="#df870e" stroke-width="4"/>
+<text x="2571" y="3236" font-size="35" font-weight="500" fill="#76523b" text-anchor="start">鲜制，无需熟成</text>
+</g>
+<g id="cheese-PAR">
+<g transform="translate(2592 3568) rotate(-2.5783100780887045)">
+<svg x="-262" y="-178.5854700854701" width="524" height="357.1709401709402" viewBox="13 1180 468 319" overflow="hidden"><use xlink:href="#board"/></svg></g>
+<text x="2592" y="3861" font-size="84" font-weight="700" fill="#ae431d" text-anchor="middle" font-family="Georgia,serif">Parmigiano Reggiano</text>
+<text x="2592" y="3937" font-size="41" font-weight="700" fill="#4b3023" text-anchor="middle">帕尔米贾诺雷贾诺 · 意大利 / 部分脱脂生牛乳</text>
+<text x="2057" y="4019" font-size="44" font-weight="700" fill="#ae431d" text-anchor="start">• 风味</text>
+<text x="2189" y="4019" font-size="44" font-weight="400" fill="#4b3023" text-anchor="start">先有鲜果的清甜和坚果的香，回味如肉汤般鲜。</text>
+<text x="2057" y="4087" font-size="44" font-weight="700" fill="#4d6c57" text-anchor="start">• 口感</text>
+<text x="2189" y="4087" font-size="44" font-weight="400" fill="#4b3023" text-anchor="start">一掰就碎成小块，细小的颗粒在舌尖慢慢化开。</text>
+<path d="M 2076 4127 v13 l9 4" fill="none" stroke="#df870e" stroke-width="4"/><circle cx="2076" cy="4140" r="16" fill="none" stroke="#df870e" stroke-width="4"/>
+<text x="2108" y="4155" font-size="35" font-weight="500" fill="#76523b" text-anchor="start">熟成至少 12 个月，风味以 22–24 个月为例</text>
+</g>
+<g id="cheese-ROQ">
+<g transform="translate(2559 4461) rotate(2.0053522829578814)">
+<svg x="-250" y="-179.7872340425532" width="500" height="359.5744680851064" viewBox="536 1167 470 338" overflow="hidden"><use xlink:href="#board"/></svg></g>
+<text x="2559" y="4758" font-size="84" font-weight="700" fill="#ae431d" text-anchor="middle" font-family="Georgia,serif">Roquefort</text>
+<text x="2559" y="4834" font-size="41" font-weight="700" fill="#4b3023" text-anchor="middle">罗克福 · 法国 / 生绵羊乳</text>
+<text x="2002" y="4916" font-size="44" font-weight="700" fill="#ae431d" text-anchor="start">• 风味</text>
+<text x="2134" y="4916" font-size="44" font-weight="400" fill="#4b3023" text-anchor="start">蓝纹的辛香很鲜明，咸味过后透出羊乳的回甘。</text>
+<text x="2002" y="4984" font-size="44" font-weight="700" fill="#4d6c57" text-anchor="start">• 口感</text>
+<text x="2134" y="4984" font-size="43" font-weight="400" fill="#4b3023" text-anchor="start">切面湿润，轻压即软，回温后如奶油般在口中化开。</text>
+<path d="M 2021 5024 v13 l9 4" fill="none" stroke="#df870e" stroke-width="4"/><circle cx="2021" cy="5037" r="16" fill="none" stroke="#df870e" stroke-width="4"/>
+<text x="2053" y="5052" font-size="35" font-weight="500" fill="#76523b" text-anchor="start">熟成至少 90 天，其中至少 14 天在洞窖中熟成</text>
+</g>
+<g id="milk-comparison">
+<text x="284" y="3765" font-size="77" font-weight="700" fill="#4b3023" text-anchor="start">每公斤成品奶酪的用奶量</text>
+<text x="1185" y="3765" font-size="57" font-weight="700" fill="#4b3023" text-anchor="start" font-family="Georgia,serif">(kg)</text>
+<text x="633" y="3891" font-size="41" font-weight="700" fill="#4b3023" text-anchor="end">菲达</text>
+<g transform="translate(686 3837)"><use xlink:href="#bottle" fill="#e8d5b9"/><g clip-path="url(#bottleClip)"><rect y="0" width="46" height="72" fill="#f79851"/><rect y="0" width="46" height="72" fill="#b84529"/></g></g>
+<g transform="translate(763 3837)"><use xlink:href="#bottle" fill="#e8d5b9"/><g clip-path="url(#bottleClip)"><rect y="28.8" width="46" height="43.199999999999996" fill="#f79851"/><rect y="28.8" width="46" height="43.199999999999996" fill="#b84529"/></g></g>
+<text x="849" y="3894" font-size="49" font-weight="700" fill="#ae431d" text-anchor="start" font-family="Georgia,serif">≈4.0</text>
+<text x="633" y="3991" font-size="41" font-weight="700" fill="#4b3023" text-anchor="end">曼彻格</text>
+<g transform="translate(686 3937)"><use xlink:href="#bottle" fill="#e8d5b9"/><g clip-path="url(#bottleClip)"><rect y="0" width="46" height="72" fill="#f79851"/><rect y="0" width="46" height="72" fill="#b84529"/></g></g>
+<g transform="translate(763 3937)"><use xlink:href="#bottle" fill="#e8d5b9"/><g clip-path="url(#bottleClip)"><rect y="25.919999999999998" width="46" height="46.08" fill="#f79851"/><rect y="25.919999999999998" width="46" height="46.08" fill="#b84529"/></g></g>
+<text x="849" y="3994" font-size="49" font-weight="700" fill="#ae431d" text-anchor="start" font-family="Georgia,serif">≈4.1</text>
+<text x="633" y="4091" font-size="41" font-weight="700" fill="#4b3023" text-anchor="end">莫扎里拉</text>
+<g transform="translate(686 4037)"><use xlink:href="#bottle" fill="#e8d5b9"/><g clip-path="url(#bottleClip)"><rect y="0" width="46" height="72" fill="#f79851"/><rect y="0" width="46" height="72" fill="#b84529"/></g></g>
+<g transform="translate(763 4037)"><use xlink:href="#bottle" fill="#e8d5b9"/><g clip-path="url(#bottleClip)"><rect y="20.160000000000004" width="46" height="51.839999999999996" fill="#f79851"/><rect y="20.160000000000004" width="46" height="51.839999999999996" fill="#b84529"/></g></g>
+<text x="849" y="4094" font-size="49" font-weight="700" fill="#ae431d" text-anchor="start" font-family="Georgia,serif">≈4.3</text>
+<text x="633" y="4191" font-size="41" font-weight="700" fill="#4b3023" text-anchor="end">罗克福</text>
+<g transform="translate(686 4137)"><use xlink:href="#bottle" fill="#e8d5b9"/><g clip-path="url(#bottleClip)"><rect y="0" width="46" height="72" fill="#f79851"/><rect y="0" width="46" height="72" fill="#b84529"/></g></g>
+<g transform="translate(763 4137)"><use xlink:href="#bottle" fill="#e8d5b9"/><g clip-path="url(#bottleClip)"><rect y="5.759999999999997" width="46" height="66.24000000000001" fill="#f79851"/><rect y="17.28" width="46" height="54.72" fill="#b84529"/></g></g>
+<text x="849" y="4194" font-size="49" font-weight="700" fill="#ae431d" text-anchor="start" font-family="Georgia,serif">≈4.4–4.8</text>
+<text x="633" y="4291" font-size="41" font-weight="700" fill="#4b3023" text-anchor="end">切达</text>
+<g transform="translate(686 4237)"><use xlink:href="#bottle" fill="#e8d5b9"/><g clip-path="url(#bottleClip)"><rect y="0" width="46" height="72" fill="#f79851"/><rect y="0" width="46" height="72" fill="#b84529"/></g></g>
+<g transform="translate(763 4237)"><use xlink:href="#bottle" fill="#e8d5b9"/><g clip-path="url(#bottleClip)"><rect y="0" width="46" height="72" fill="#f79851"/><rect y="0" width="46" height="72" fill="#b84529"/></g></g>
+<g transform="translate(840 4237)"><use xlink:href="#bottle" fill="#e8d5b9"/><g clip-path="url(#bottleClip)"><rect y="0" width="46" height="72" fill="#f79851"/><rect y="0" width="46" height="72" fill="#b84529"/></g></g>
+<g transform="translate(917 4237)"><use xlink:href="#bottle" fill="#e8d5b9"/><g clip-path="url(#bottleClip)"><rect y="5.759999999999997" width="46" height="66.24000000000001" fill="#f79851"/><rect y="5.759999999999997" width="46" height="66.24000000000001" fill="#b84529"/></g></g>
+<text x="1003" y="4294" font-size="49" font-weight="700" fill="#ae431d" text-anchor="start" font-family="Georgia,serif">≈9.8</text>
+<text x="633" y="4391" font-size="41" font-weight="700" fill="#4b3023" text-anchor="end">孔泰</text>
+<g transform="translate(686 4337)"><use xlink:href="#bottle" fill="#e8d5b9"/><g clip-path="url(#bottleClip)"><rect y="0" width="46" height="72" fill="#f79851"/><rect y="0" width="46" height="72" fill="#b84529"/></g></g>
+<g transform="translate(763 4337)"><use xlink:href="#bottle" fill="#e8d5b9"/><g clip-path="url(#bottleClip)"><rect y="0" width="46" height="72" fill="#f79851"/><rect y="0" width="46" height="72" fill="#b84529"/></g></g>
+<g transform="translate(840 4337)"><use xlink:href="#bottle" fill="#e8d5b9"/><g clip-path="url(#bottleClip)"><rect y="0" width="46" height="72" fill="#f79851"/><rect y="0" width="46" height="72" fill="#b84529"/></g></g>
+<g transform="translate(917 4337)"><use xlink:href="#bottle" fill="#e8d5b9"/><g clip-path="url(#bottleClip)"><rect y="0" width="46" height="72" fill="#f79851"/><rect y="0" width="46" height="72" fill="#b84529"/></g></g>
+<g transform="translate(994 4337)"><use xlink:href="#bottle" fill="#e8d5b9"/><g clip-path="url(#bottleClip)"><rect y="63.36" width="46" height="8.64" fill="#f79851"/><rect y="63.36" width="46" height="8.64" fill="#b84529"/></g></g>
+<text x="1080" y="4394" font-size="49" font-weight="700" fill="#ae431d" text-anchor="start" font-family="Georgia,serif">≈10.3</text>
+<text x="633" y="4491" font-size="41" font-weight="700" fill="#4b3023" text-anchor="end">格吕耶尔</text>
+<g transform="translate(686 4437)"><use xlink:href="#bottle" fill="#e8d5b9"/><g clip-path="url(#bottleClip)"><rect y="0" width="46" height="72" fill="#f79851"/><rect y="0" width="46" height="72" fill="#b84529"/></g></g>
+<g transform="translate(763 4437)"><use xlink:href="#bottle" fill="#e8d5b9"/><g clip-path="url(#bottleClip)"><rect y="0" width="46" height="72" fill="#f79851"/><rect y="0" width="46" height="72" fill="#b84529"/></g></g>
+<g transform="translate(840 4437)"><use xlink:href="#bottle" fill="#e8d5b9"/><g clip-path="url(#bottleClip)"><rect y="0" width="46" height="72" fill="#f79851"/><rect y="0" width="46" height="72" fill="#b84529"/></g></g>
+<g transform="translate(917 4437)"><use xlink:href="#bottle" fill="#e8d5b9"/><g clip-path="url(#bottleClip)"><rect y="0" width="46" height="72" fill="#f79851"/><rect y="0" width="46" height="72" fill="#b84529"/></g></g>
+<g transform="translate(994 4437)"><use xlink:href="#bottle" fill="#e8d5b9"/><g clip-path="url(#bottleClip)"><rect y="20.160000000000004" width="46" height="51.839999999999996" fill="#f79851"/><rect y="20.160000000000004" width="46" height="51.839999999999996" fill="#b84529"/></g></g>
+<text x="1080" y="4494" font-size="49" font-weight="700" fill="#ae431d" text-anchor="start" font-family="Georgia,serif">≈11.8</text>
+<text x="633" y="4591" font-size="41" font-weight="700" fill="#4b3023" text-anchor="end">帕尔米贾诺雷贾诺</text>
+<g transform="translate(686 4537)"><use xlink:href="#bottle" fill="#e8d5b9"/><g clip-path="url(#bottleClip)"><rect y="0" width="46" height="72" fill="#f79851"/><rect y="0" width="46" height="72" fill="#b84529"/></g></g>
+<g transform="translate(763 4537)"><use xlink:href="#bottle" fill="#e8d5b9"/><g clip-path="url(#bottleClip)"><rect y="0" width="46" height="72" fill="#f79851"/><rect y="0" width="46" height="72" fill="#b84529"/></g></g>
+<g transform="translate(840 4537)"><use xlink:href="#bottle" fill="#e8d5b9"/><g clip-path="url(#bottleClip)"><rect y="0" width="46" height="72" fill="#f79851"/><rect y="0" width="46" height="72" fill="#b84529"/></g></g>
+<g transform="translate(917 4537)"><use xlink:href="#bottle" fill="#e8d5b9"/><g clip-path="url(#bottleClip)"><rect y="0" width="46" height="72" fill="#f79851"/><rect y="0" width="46" height="72" fill="#b84529"/></g></g>
+<g transform="translate(994 4537)"><use xlink:href="#bottle" fill="#e8d5b9"/><g clip-path="url(#bottleClip)"><rect y="0" width="46" height="72" fill="#f79851"/><rect y="0" width="46" height="72" fill="#b84529"/></g></g>
+<g transform="translate(1071 4537)"><use xlink:href="#bottle" fill="#e8d5b9"/><g clip-path="url(#bottleClip)"><rect y="23.039999999999996" width="46" height="48.96" fill="#f79851"/><rect y="23.039999999999996" width="46" height="48.96" fill="#b84529"/></g></g>
+<text x="1157" y="4594" font-size="49" font-weight="700" fill="#ae431d" text-anchor="start" font-family="Georgia,serif">≈14.2</text>
+<g transform="translate(290 4680)"><use xlink:href="#bottle" fill="#e8d5b9"/><g clip-path="url(#bottleClip)"><rect y="0" width="46" height="72" fill="#f79851"/><rect y="0" width="46" height="72" fill="#b84529"/></g></g>
+<text x="365" y="4734" font-size="41" font-weight="700" fill="#4b3023" text-anchor="start">每满瓶代表 2.5 kg 原料乳</text>
+<text x="290" y="4810" font-size="35" font-weight="400" fill="#76523b" text-anchor="start">用奶量为估算值，体积按 1 L ≈ 1.03 kg 折算。</text>
+<text x="290" y="4864" font-size="35" font-weight="400" fill="#76523b" text-anchor="start">奶种、含水量及称重时的熟成程度因来源而异。</text>
+<text x="290" y="4918" font-size="35" font-weight="400" fill="#76523b" text-anchor="start">切达采用英国同类统计值，曼彻格取自乳坊实例。</text>
+<text x="290" y="4972" font-size="35" font-weight="400" fill="#76523b" text-anchor="start">罗克福按整轮重量折算，橙色部分表示估算区间。</text>
+<text x="290" y="5026" font-size="35" font-weight="400" fill="#76523b" text-anchor="start"></text>
+<text x="290" y="5080" font-size="35" font-weight="400" fill="#76523b" text-anchor="start">资料来源　各产区奶酪协会、欧盟地理标志规范、</text>
+<text x="290" y="5134" font-size="35" font-weight="400" fill="#76523b" text-anchor="start">英国 Defra、fi-compass 及 Fuente Lázaro 乳坊</text>
+</g></svg>

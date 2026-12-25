@@ -1,0 +1,10 @@
+cheese_id,variant_id,rule,threshold_value,threshold_unit,spec_operator,spec_value,spec_unit,source_id
+MOZ,main,fresh,,,,,,M1
+FET,main,minimum,2,month,,,,F1
+MAN,small,minimum,30,day,<=,1.5,kg,A1
+MAN,large,minimum,60,day,>,1.5,kg,A1
+ROQ,main,minimum,90,day,,,,R1
+COM,main,minimum,120,day,,,,C1
+GRU,main,earliest_sale,5,month,,,,G1
+CHE,main,earliest_sale,9,month,,,,H1
+PAR,main,minimum,12,month,,,,P1

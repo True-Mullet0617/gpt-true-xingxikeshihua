@@ -1,0 +1,9 @@
+cheese_id,milk_kg_per_kg,milk_kg_low,milk_kg_high,ageing_plot_days,ageing_alt_plot_days,case_count
+MOZ,4.3,,,0,,1
+FET,4,,,61,,1
+MAN,4.1,,,30,60,1
+ROQ,4.6,4.4,4.8,90,,1
+COM,10.3,,,120,,1
+GRU,11.8,,,152,,1
+CHE,9.8,,,274,,1
+PAR,14.2,,,365,,1

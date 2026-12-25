@@ -1,0 +1,9 @@
+cheese_id,milk_input_value,milk_input_unit,cheese_mass_kg,mass_min_kg,mass_max_kg,basis_code,source_id
+MOZ,4.2,L,1,,,regional_average,M2
+FET,4,kg,1,,,sector_estimate,F2
+MAN,4,L,1,,,producer_example,A2
+ROQ,12,L,,2.6,2.8,piece_weight_range,R2
+COM,400,L,40,,,reference_wheel,C2
+GRU,400,L,35,,,reference_wheel,G2
+CHE,9.5,L,1,,,category_proxy,H2
+PAR,550,L,40,,,reference_wheel,P2

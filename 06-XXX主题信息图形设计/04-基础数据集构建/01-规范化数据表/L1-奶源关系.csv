@@ -1,0 +1,10 @@
+cheese_id,milk_species_id,role,max_share_pct
+MOZ,BUF,sole,
+FET,EWE,primary,
+FET,GOAT,optional,30
+MAN,EWE,sole,
+ROQ,EWE,sole,
+COM,COW,sole,
+GRU,COW,sole,
+CHE,COW,sole,
+PAR,COW,sole,

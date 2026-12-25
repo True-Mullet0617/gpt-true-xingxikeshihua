@@ -1,0 +1,8 @@
+﻿source_id,object,input_value,input_unit,output_min,output_max,output_unit,evidence_type
+M2,Mozzarella di Bufala Campana DOP,4.2,L,1,1,kg,regional_average
+F2,Feta PDO,4,kg,1,1,kg,sector_estimate
+A2,Queso Manchego PDO,4,L,1,1,kg,producer_example
+R2,Roquefort PDO,12,L,2.6,2.8,kg,piece_weight_range
+C2,Comté AOP,400,L,40,40,kg,reference_wheel
+G2,Le Gruyère AOP,400,L,35,35,kg,reference_wheel
+P2,Parmigiano Reggiano PDO,550,L,40,40,kg,reference_wheel

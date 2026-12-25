@@ -1,0 +1,9 @@
+cheese_id,row_order,kg_low,kg_high,full_bottles,last_fill_min,last_fill_max
+FET,1,4.0,,1,0.60,0.60
+MAN,2,4.1,,1,0.64,0.64
+MOZ,3,4.3,,1,0.72,0.72
+ROQ,4,4.4,4.8,1,0.76,0.92
+CHE,5,9.8,,3,0.92,0.92
+COM,6,10.3,,4,0.12,0.12
+GRU,7,11.8,,4,0.72,0.72
+PAR,8,14.2,,5,0.68,0.68

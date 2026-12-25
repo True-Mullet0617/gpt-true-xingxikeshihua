@@ -1,0 +1,5 @@
+﻿cheese_id,rule_type,lower,upper,unit,source_id
+COM,flavour_example,12,12,month,C4
+GRU,classic,6,9,month,G3
+PAR,flavour_example,22,24,month,P3
+ROQ,cave_within_total,14,,day,R4

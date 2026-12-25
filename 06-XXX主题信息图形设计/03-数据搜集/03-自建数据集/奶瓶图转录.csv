@@ -1,0 +1,9 @@
+﻿cheese_id,row_order,display_low,display_high,unit,version
+FET,1,4.0,,kg/kg,V6
+MAN,2,4.1,,kg/kg,V6
+MOZ,3,4.3,,kg/kg,V6
+ROQ,4,4.4,4.8,kg/kg,V6
+CHE,5,9.8,,kg/kg,V6
+COM,6,10.3,,kg/kg,V6
+GRU,7,11.8,,kg/kg,V6
+PAR,8,14.2,,kg/kg,V6

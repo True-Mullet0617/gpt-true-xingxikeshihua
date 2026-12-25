@@ -1,0 +1,17 @@
+﻿cheese_id,sense_type,description,source_id,record_id
+CHE,flavour,坚果香越嚼越浓，收尾有一丝清酸。,H3,CHE-F
+CHE,texture,质地紧实，咬下去有阻力，很有嚼劲。,H3,CHE-T
+COM,flavour,烤榛子和奶油香中透出果干的甜。,C3,COM-F
+COM,texture,紧密细腻，在舌面化开后滑如奶油。,C3,COM-T
+FET,flavour,咸中透着乳酸，偶尔带点胡椒味。,F3,FET-F
+FET,texture,切片能成形，轻压就散成湿润小块。,F3,FET-T
+GRU,flavour,淡淡果香从乳香中透出，回味有坚果的甜。,G3,GRU-F
+GRU,texture,入口紧实柔韧，嚼几下便在舌面慢慢融开。,G3,GRU-T
+MAN,flavour,羊乳香浓，入口微酸，熟成越久辛辣感越明显。,A3,MAN-F
+MAN,texture,咬下去很少回弹，入口油润，久熟后颗粒感更明显。,A3,MAN-T
+MOZ,flavour,水牛乳带着黄油的浓香，又有酸奶般的微酸。,M3,MOZ-F
+MOZ,texture,薄薄的外层富有弹性，咬开便渗出乳清。,M3,MOZ-T
+PAR,flavour,先有鲜果的清甜和坚果的香，回味如肉汤般鲜。,P3,PAR-F
+PAR,texture,一掰就碎成小块，细小的颗粒在舌尖慢慢化开。,P3,PAR-T
+ROQ,flavour,蓝纹的辛香很鲜明，咸味过后透出羊乳的回甘。,R3,ROQ-F
+ROQ,texture,切面湿润，轻压即软，回温后如奶油般在口中化开。,R3,ROQ-T

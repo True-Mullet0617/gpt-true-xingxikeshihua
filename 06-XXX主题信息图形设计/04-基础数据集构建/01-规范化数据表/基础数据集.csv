@@ -1,0 +1,9 @@
+﻿cheese_id,display_name,sort_key,initial,index_rank,display_zh,chart_zh,place_label,art_id
+CHE,Cheddar,cheddar,C,1,农场切达,切达,英国西南部,CHE
+COM,Comté,comte,C,2,孔泰,孔泰,法国,COM
+FET,Feta,feta,F,3,菲达,菲达,希腊,FET
+GRU,Gruyère,gruyere,G,4,格吕耶尔,格吕耶尔,瑞士,GRU
+MAN,Manchego,manchego,M,5,曼彻格,曼彻格,西班牙,WHEEL
+MOZ,Mozzarella,mozzarella,M,6,莫扎里拉,莫扎里拉,意大利坎帕尼亚,MOZ
+PAR,Parmigiano Reggiano,parmigianoreggiano,P,7,帕尔米贾诺雷贾诺,帕尔米贾诺雷贾诺,意大利,PAR
+ROQ,Roquefort,roquefort,R,8,罗克福,罗克福,法国,ROQ

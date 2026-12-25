@@ -1,0 +1,9 @@
+cheese_id,name_zh,official_name,country_zh,country_en,milk_group_id,process_group_id,process_text
+MOZ,坎帕尼亚水牛莫扎里拉,Mozzarella di Bufala Campana DOP,意大利,Italy,BUF,PR1,凝乳酸化后热拉伸，成形后盐水浸渍
+FET,菲达,Feta PDO,希腊,Greece,EWE_GOAT,PR2,凝乳入模自然沥水，干盐后分两阶段盐水熟成
+MAN,曼彻格,Queso Manchego PDO,西班牙,Spain,EWE,PR3,凝乳切割排乳清，入模压制后盐渍熟成
+ROQ,罗克福,Roquefort PDO,法国,France,EWE,PR4,凝乳接种蓝纹霉菌，盐渍穿刺后在天然洞穴熟成
+COM,孔泰,Comté AOP,法国,France,COW,PR5,切碎并加热凝乳，入模压制后在地窖熟成
+GRU,格吕耶尔,Le Gruyère AOP,瑞士,Switzerland,COW,PR5,加热凝乳，压制后盐水浸渍，熟成中翻轮刷盐水
+CHE,西乡农场切达,West Country Farmhouse Cheddar PDO,英国,United Kingdom,COW,PR3,凝乳堆叠翻转后切碎加盐，再压制熟成
+PAR,帕尔米贾诺雷贾诺,Parmigiano Reggiano PDO,意大利,Italy,COW,PR5,混合部分脱脂乳与全乳，凝乳加热后装模沥水定型及盐水浸渍
