@@ -1,0 +1,10 @@
+position_id,whole_id,top_to_bottom,ingredient_id,label_en,name_zh,recipe_row
+P01,S01,1,I01,White Bread,白面包,1
+P02,S01,2,I02,Sliced Onion,洋葱圈,2
+P03,S01,3,I03,Sliced Tomato,番茄片,3
+P04,S01,4,I04,Sliced Paprika,甜椒片,4
+P05,S01,5,I05,Sliced Cheese,芝士片,5
+P06,S01,6,I06,Beef,牛肉,6
+P07,S01,7,I07,Lettuce,生菜,7
+P08,S01,8,I08,Mayonnaise,蛋黄酱,8
+P09,S01,9,I01,White Bread,白面包,1
